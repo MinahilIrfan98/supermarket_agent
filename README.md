@@ -25,7 +25,7 @@ A small AI agent for Campus Mart supermarket. It answers:
 pip install "langchain[mcp]" langchain-text-splitters fastmcp langchain-ollama langchain-google-genai numpy
 ```
 
-This copy uses Gemini (`gemini-3.6-flash` for chat, `gemini-embedding-001` for embeddings).
+This copy uses Gemini (`gemini-3.5-flash-lite` for chat, `gemini-embedding-001` for embeddings).
 Set your own key as an environment variable; it is never stored in the code:
 
 ```

@@ -30,7 +30,7 @@ if _env.exists():
 # Gemini (cloud):  CHAT_PROVIDER = "google_genai", set the GOOGLE_API_KEY variable
 # This copy uses Gemini for both chat and embeddings. The key is read from the
 # GOOGLE_API_KEY environment variable and is never written in this file.
-CHAT_MODEL = "gemini-3.6-flash"
+CHAT_MODEL = "gemini-3.5-flash-lite"
 CHAT_PROVIDER = "google_genai"
 EMBED_MODEL = "gemini-embedding-001"
 EMBED_PROVIDER = "google_genai"
